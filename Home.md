@@ -15,3 +15,6 @@ Troubleshooting complex cloud environments to ensure reliability and performance
 💡 I’m passionate about driving cloud innovation, building efficient infrastructures, and enabling seamless collaboration across teams.
 
 🌐 Always exploring ways to optimize infrastructure and deliver high-performance cloud solutions.
+
+
+<img width="1066" height="595" alt="image" src="https://github.com/user-attachments/assets/048b81de-5f2e-4105-9669-3b54245d23bb" />
